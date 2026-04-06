@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.overall {
+    width: 100%;
+    min-height: 100vh;
+    background-color: black;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+.navbar-collapse {
+    flex-basis: 100%;
+    flex-grow: 0;
+    align-items: center;
+}
+
+.clr {
+    background-color: white !important;
+    color: black !important;
+}
+
+nav i {
+    font-size: 20px; 
+}
+
+.dark-button:checked~.navbar {
+    background-color: rgb(40, 40, 40) !important;
+    color: white !important;
+}
+
+.dark-button:checked~.home {
+    background-color: black;
+    color: white;
+}
+
+.dark-button:checked~.about {
+    background-color: rgba(20, 20, 20);
+    color: white;
+}
+
+.dark-button:checked~.education {
+    background-color: black;
+    color: white;
+}
+
+.dark-button:checked~footer {
+    background-color: black;
+    color: white;
+}
+
+.dark-button {
+    display: none;
+}
+
+/* Home page styles */
+.home {
+    background-color: bisque;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px 30px;
+    padding-top: 100px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.my-details {
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.category {
+    font-size: small;
+}
+
+.summary {
+    font-size: small;
+}
+
+.my-photo {
+    height: 300px;
+    width: 280px;
+    box-shadow: 0px 3px 20px black;
+}
+
+/* About */
+.about {
+    width: 100%;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 30px;
+}
+
+.edu-title {
+    text-align: center;
+    padding: 10px;
+}
+
+.personal-details {
+    font-size: 13px;    
+}
+
+p i {
+    font-size: 20px;
+}
+
+/* Education styles */
+.education {
+    width: 100%;
+    background-color: lavender;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 30px;
+}
+
+.edu-title {
+    text-align: center;
+    padding: 10px;
+}
+
+.college {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 40px 0px;
+    flex-wrap: wrap;
+}
+
+.college-content {
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.college-photo {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 20px 0;
+}
+
+.college-details {
+    font-size: small;
+}
+
+.experience {
+    width: 100%;
+    background-color: ghostwhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 30px;
+}
+.work-details {
+    font-size: small;
+}
+
+
+/* Footer page style */
+footer {
+    width: 100%;
+    background-color: lightgreen;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 30px;
+}
+
+.icons {
+    font-size: xx-large;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .navbar-collapse {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home {
+        flex-direction: column;
+    }
+
+    .my-details {
+        text-align: center;
+    }
+
+    .about, .education {
+        text-align: center;
+    }
+
+    .college {
+        flex-direction: column;
+    }
+
+    .college-content, .college-photo {
+        width: 100%;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .icons {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .my-photo {
+        width: 200px;
+        height: auto;
+    }
+
+    .icons {
+        gap: 10px;
+    }
+}
